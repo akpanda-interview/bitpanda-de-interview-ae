@@ -1,0 +1,10 @@
+{
+  "name": "intern-interview",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install pytest requests duckdb && curl https://install.duckdb.org | sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot", "GitHub.copilot-chat"]
+    }
+  }
+}
